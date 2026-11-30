@@ -1,0 +1,30 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "PKVNVBCDJW.com.example.kinfulMobile",
+        "paths": [
+          "/invite/*",
+          "/circle/*",
+          "/product/*",
+          "/order/*"
+        ]
+      },
+      {
+        "appID": "PKVNVBCDJW.com.digicard.digicard",
+        "paths": [
+          "/digi-card-deeplink/c/*",
+          "/digi-card-deeplink/card/*",
+          "/c/*",
+          "/card/*"
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "PKVNVBCDJW.com.example.kinfulMobile"
+    ]
+  }
+}

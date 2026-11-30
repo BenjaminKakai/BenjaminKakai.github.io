@@ -1,0 +1,26 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.kinful_mobile",
+      "sha256_cert_fingerprints": [
+        "95:87:41:00:98:17:D1:E1:E2:A9:8B:16:61:8D:80:D0:06:BC:3B:EE:07:D4:F0:A8:BF:55:B1:04:27:DE:60:40"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.digicard.digicard",
+      "sha256_cert_fingerprints": [
+        "95:87:41:00:98:17:D1:E1:E2:A9:8B:16:61:8D:80:D0:06:BC:3B:EE:07:D4:F0:A8:BF:55:B1:04:27:DE:60:40"
+      ]
+    }
+  }
+]

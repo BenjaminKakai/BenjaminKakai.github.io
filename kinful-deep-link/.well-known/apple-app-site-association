@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "PKVNVBCDJW.com.example.kinfulMobile",
+        "paths": [
+          "/invite/*",
+          "/circle/*",
+          "/product/*",
+          "/order/*"
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": ["PKVNVBCDJW.com.example.kinfulMobile"]
+  }
+}

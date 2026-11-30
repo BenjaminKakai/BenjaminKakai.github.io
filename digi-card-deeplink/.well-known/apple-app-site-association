@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "PKVNVBCDJW.com.digicard.digicard",
+        "paths": [
+          "/digi-card-deeplink/c/*",
+          "/digi-card-deeplink/card/*",
+          "/c/*",
+          "/card/*"
+        ]
+      }
+    ]
+  }
+}
